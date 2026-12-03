@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Que profissional de RH você seria?</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=VT323&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#2340ff;--lime:#c6f432;--pink:#ff5cb5;--chrome:#c9cdd6;--paper:#f7f7f3;--ink:#0a0a1f;--bg:#eceae4;--fg:#0a0a1f;--ln:#0a0a1f14;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d0f2b;--fg:#f7f7f3;--ln:#ffffff14}}
+:root[data-theme="dark"]{--bg:#0d0f2b;--fg:#f7f7f3;--ln:#ffffff14}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);background-image:linear-gradient(var(--ln) 1px,transparent 1px),linear-gradient(90deg,var(--ln) 1px,transparent 1px);background-size:40px 40px;color:var(--fg);font:500 16px/1.5 "Space Grotesk",system-ui,sans-serif;padding:16px 12px 36px;display:flex;justify-content:center}
+.th{width:100%;max-width:560px}
+.mq{overflow:hidden;background:var(--ink);color:var(--lime);font:20px/1 "VT323",monospace;display:flex;justify-content:space-between;padding:7px 12px;border:3px solid var(--ink);margin-bottom:12px;letter-spacing:.06em;white-space:nowrap;gap:10px}
+.stage{position:relative;aspect-ratio:4/5;container-type:inline-size;overflow:hidden;border:4px solid var(--ink);box-shadow:8px 8px 0 var(--ink);background:var(--blue);color:var(--ink)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(#ffffff2e 1px,transparent 1px),linear-gradient(90deg,#ffffff2e 1px,transparent 1px);background-size:8% 6.4%}
+.spot{position:absolute;inset:0;background:radial-gradient(ellipse 70% 80% at 50% 0,#ffffff55,transparent 70%);z-index:1;animation:sway 6s ease-in-out infinite alternate}
+@keyframes sway{from{transform:translateX(-7%)}to{transform:translateX(7%)}}
+.floor{position:absolute;left:0;right:0;bottom:0;height:7cqw;background:repeating-linear-gradient(90deg,var(--pink) 0 9cqw,#e8479f 9cqw 9.6cqw);border-top:4px solid var(--ink);z-index:2}
+.floor::after{content:"bruna vasconcelos · RH";position:absolute;inset:0;display:grid;place-items:center;font:3.6cqw "VT323",monospace;color:var(--ink);letter-spacing:.05em}
+.scr{position:absolute;inset:13cqw 6cqw 9cqw;z-index:3;display:flex;flex-direction:column;justify-content:center;animation:in .45s}
+@keyframes in{from{opacity:0;transform:translateY(3cqw) scale(.97)}to{opacity:1;transform:none}}
+.cur{position:absolute;top:0;bottom:0;width:51%;z-index:5;transition:transform 1s cubic-bezier(.7,0,.2,1);background:repeating-linear-gradient(90deg,#ff5cb5 0,#ff5cb5 5cqw,#e8479f 5cqw,#e8479f 6.6cqw,#ff7ac4 6.6cqw,#ff7ac4 9.5cqw)}
+.cur::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a0a1f33,transparent 30%,transparent 70%,#0a0a1f33)}
+.cur::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3.4cqw;background:repeating-linear-gradient(90deg,var(--lime) 0 2cqw,var(--ink) 2cqw 2.6cqw);border-top:3px solid var(--ink)}
+.cur.l{left:0;transform:translateX(-102%);border-right:4px solid var(--ink)}
+.cur.r{right:0;transform:translateX(102%);border-left:4px solid var(--ink)}
+.closed .cur{transform:none}
+.val{position:absolute;left:0;right:0;top:0;height:9cqw;z-index:8;background:radial-gradient(circle at 50% 0,var(--blue) 0 4.4cqw,transparent 4.6cqw) 0 100%/9cqw 4.4cqw repeat-x,linear-gradient(var(--blue),var(--blue)) 0 0/100% 5.6cqw no-repeat;display:flex;justify-content:space-around;align-items:center;padding-bottom:3cqw}
+.val::before{content:"";position:absolute;left:0;right:0;top:5.2cqw;height:4px;background:var(--ink)}
+.val i{width:2.6cqw;height:2.6cqw;border-radius:50%;background:var(--lime);border:2px solid var(--ink);animation:bl 1.2s infinite;margin-top:-2cqw}
+.val i:nth-child(even){background:var(--pink);animation-delay:.6s}
+@keyframes bl{50%{opacity:.35}}
+.openb{position:absolute;inset:0;z-index:9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4cqw;transition:opacity .3s;padding:0 8cqw}
+.openb.hide{opacity:0;pointer-events:none}
+.openb h1{font:400 8.2cqw/1.05 "Archivo Black",sans-serif;margin:0;text-align:center;color:var(--paper);text-shadow:.8cqw .8cqw 0 var(--ink)}
+.btn{font:400 4.4cqw "Archivo Black",sans-serif;background:var(--lime);color:var(--ink);border:4px solid var(--ink);box-shadow:1.2cqw 1.2cqw 0 var(--ink);padding:2cqw 4.4cqw;cursor:pointer;text-align:left}
+.btn:hover{background:var(--paper)}.btn:active{transform:translate(.8cqw,.8cqw);box-shadow:.3cqw .3cqw 0 var(--ink)}
+.btn:focus-visible,.opt:focus-visible{outline:4px solid var(--pink);outline-offset:3px}
+.btn.sm{font-size:3.6cqw;padding:1.6cqw 3.2cqw;margin:1cqw 2cqw 0 0}
+.card{background:var(--paper);border:4px solid var(--ink);box-shadow:2cqw 2cqw 0 var(--ink)}
+.bar{background:var(--blue);color:#fff;font:4.8cqw/1 "VT323",monospace;display:flex;justify-content:space-between;align-items:center;padding:1.2cqw 2.2cqw;border-bottom:4px solid var(--ink)}
+.bar i{display:flex;gap:1.2cqw}.bar i b{width:3cqw;height:3cqw;background:var(--paper);border:2px solid var(--ink)}
+.in{padding:4.2cqw}
+.h{font:400 7.6cqw/1.04 "Archivo Black",sans-serif;letter-spacing:-.02em;margin:0 0 2.6cqw}
+mark{background:var(--lime);color:var(--ink);padding:0 1.2cqw}
+.s{font:600 3.9cqw/1.4 "Space Grotesk",sans-serif;margin:0 0 2.6cqw}
+.chip{display:inline-block;background:var(--lime);border:3px solid var(--ink);font:4.4cqw/1.2 "VT323",monospace;padding:0 2cqw;margin-bottom:2.4cqw}
+.pr{display:flex;gap:1.2cqw;margin:0 0 2.8cqw}.pr span{flex:1;height:2.6cqw;border:3px solid var(--ink);background:var(--paper)}.pr span.d{background:var(--lime)}.pr span.n{background:var(--pink)}
+.opt{display:block;width:100%;text-align:left;font:700 3.8cqw/1.3 "Space Grotesk",sans-serif;background:var(--paper);color:var(--ink);border:3px solid var(--ink);box-shadow:.9cqw .9cqw 0 var(--ink);padding:1.7cqw 2.6cqw;margin:0 0 2cqw;cursor:pointer}
+.opt:hover{background:var(--lime)}.opt:active{transform:translate(.6cqw,.6cqw);box-shadow:.2cqw .2cqw 0 var(--ink)}
+.top{display:flex;gap:3.4cqw;align-items:center;margin-bottom:2.6cqw}
+.top .h{margin:0}.top small{display:block;font:4.4cqw "VT323",monospace;color:#444}
+.ic{flex:0 0 19cqw;height:19cqw;border:4px solid var(--ink);display:grid;place-items:center;transform:rotate(-4deg);box-shadow:1cqw 1cqw 0 var(--ink);animation:wig 2.2s ease-in-out infinite}
+@keyframes wig{50%{transform:rotate(4deg) translateY(-1cqw)}}
+.ic svg{width:78%}
+.rw{margin:0 0 2.2cqw;font:600 3.6cqw/1.4 "Space Grotesk",sans-serif;animation:in .5s both}
+.rw:nth-of-type(1){animation-delay:.5s}.rw:nth-of-type(2){animation-delay:1.1s}.rw:nth-of-type(3){animation-delay:1.7s}
+.rw b{display:inline-block;font:3.6cqw/1.2 "VT323",monospace;padding:0 1.6cqw;border:3px solid var(--ink);margin-right:1.4cqw;vertical-align:middle;background:var(--lime)}
+.rw b.a{background:var(--pink)}.rw b.l{background:var(--blue);color:#fff}
+.mp{display:flex;align-items:center;gap:2cqw;margin:0 0 2cqw;font:700 3.4cqw "Space Grotesk",sans-serif}
+.mp label{flex:0 0 36cqw}.mp div{flex:1;height:4.4cqw;border:3px solid var(--ink);background:var(--paper)}.mp div i{display:block;height:100%;background:var(--blue);width:0;transition:width 1.2s .3s}.mp div.top1 i{background:var(--pink)}
+.mp em{flex:0 0 9cqw;font:400 3.6cqw "VT323",monospace;font-style:normal}
+.sp{position:absolute;z-index:4;color:var(--chrome);text-shadow:.5cqw .5cqw 0 var(--ink);font-size:6cqw;animation:bl 2s infinite}
+.hint{text-align:center;font:19px "VT323",monospace;margin:16px 0 0;opacity:.85}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.cur{transition-duration:.01s}.mp div i{transition:none}}
+</style>
+</head>
+<body>
+<main class="th">
+  <div class="mq"><span>TEATRO DO RH · QUIZ</span><span id="pg">cortinas</span></div>
+  <div class="stage closed" id="st">
+    <div class="grid"></div><div class="spot"></div>
+    <div class="sp" style="left:5%;top:16%">✦</div><div class="sp" style="right:6%;top:30%;animation-delay:1s">✦</div>
+    <div class="scr" id="scr" aria-live="polite"></div>
+    <div class="floor"></div>
+    <div class="cur l"></div><div class="cur r"></div>
+    <div class="val"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="openb" id="ob"><h1>QUE PROFISSIONAL DE RH VOCÊ SERIA?</h1><button class="btn" id="op" type="button">▶ ABRIR AS CORTINAS</button></div>
+  </div>
+  <p class="hint">8 cenas, 1 papel no elenco do RH. Criado por Bruna Vasconcelos · RH</p>
+</main>
+<script>
+var R={
+dp:{n:'Departamento Pessoal',s:'DP',c:'#c6f432',role:'O guardião da burocracia e da lei',p:'Cuida da folha, férias, ponto, admissões, demissões, impostos e obrigações legais.',w:'Precisão. Você transforma regra em rotina sem erro.',x:'Burocracia demais pode esconder a pessoa por trás do processo.',f:'“Quando a folha fecha certa, ninguém repara. E está tudo certo.”'},
+rs:{n:'Recrutamento e Seleção',s:'R&S',c:'#ff5cb5',role:'Quem traz o elenco certo',p:'Atrai, tria e seleciona candidatos alinhados às vagas e à cultura da empresa.',w:'Faro para gente. Você enxerga potencial antes do currículo.',x:'Volume sem conversão engana. Foque em quem realmente avança.',f:'“Antes do contrato, existe um processo.”'},
+csb:{n:'Cargos, Salários e Benefícios',s:'CSB',c:'#c9cdd6',role:'O arquiteto da carreira e da remuneração',p:'Estrutura planos de carreira, define faixas salariais e gerencia benefícios.',w:'Senso de justiça. Você cria regras claras de carreira e remuneração.',x:'Regra boa não substitui conversa. Explique o porquê das faixas.',f:'“Justiça começa em regra clara.”'},
+td:{n:'Treinamento e Desenvolvimento',s:'T&D',c:'#c6f432',role:'O mentor que prepara o elenco',p:'Capacita para a função atual e desenvolve competências para crescer e liderar.',w:'Você acredita no potencial e faz as pessoas crescerem.',x:'Treinamento sem aplicação vira evento. Meça o que mudou.',f:'“Gente que aprende entrega mais e vai mais longe.”'},
+cc:{n:'Cultura, Clima e Comunicação',s:'CCC',c:'#ff5cb5',role:'O roteirista dos valores',p:'Monitora a satisfação, fortalece valores, promove diversidade e cuida da comunicação interna.',w:'Escuta. Você sente o clima e dá voz aos valores.',x:'Cultura que só vira post não muda nada. Leve para a prática.',f:'“Cultura é o que acontece quando ninguém está olhando.”'},
+sst:{n:'Saúde e Segurança do Trabalho',s:'SST',c:'#c9cdd6',role:'O protetor do elenco',p:'Previne acidentes e doenças ocupacionais, aplica normas e promove ergonomia e bem-estar.',w:'Cuidado. Você protege quem faz a empresa funcionar.',x:'Norma cumprida não é bem-estar garantido. Escute as pessoas.',f:'“Prevenir é mais barato que remediar. E muito mais humano.”'},
+bp:{n:'RH Estratégico e People Analytics',s:'BP',c:'#c6f432',role:'O parceiro do negócio, com números na mão',p:'Apoia gestores, alinha o RH ao negócio e analisa turnover, absenteísmo e produtividade.',w:'Visão de negócio. Você liga pessoas, números e estratégia.',x:'Número sem contexto vira opinião. Ouça as histórias também.',f:'“Número sem contexto vira opinião.”'}};
+var SH={dp:'Pessoal',rs:'Recrutamento',csb:'Cargos e salários',td:'Treinamento',cc:'Cultura e clima',sst:'Segurança',bp:'Estratégico'};
+var K=['dp','rs','csb','td','cc','sst','bp'];
+var Q=[
+['Primeira segunda-feira numa empresa nova. O que você faz primeiro?',[['Confiro se documentos e prazos de todo mundo estão em dia.',{dp:2}],['Descubro que tipo de pessoa a empresa quer atrair.',{rs:2,cc:1}],['Pergunto o que cada pessoa precisa aprender para crescer.',{td:2}],['Dou uma volta para ver se o ambiente é seguro e confortável.',{sst:2}]]],
+['Duas pessoas no mesmo cargo recebem valores bem diferentes. E agora?',[['Reviso a faixa salarial e a regra que explica a diferença.',{csb:2,dp:1}],['Abro os números para ver se é padrão ou exceção.',{bp:2,csb:1}],['Converso com o time para entender o impacto no clima.',{cc:2}],['Garanto que o ajuste cumpra a lei e saia certo na folha.',{dp:2}]]],
+['O gestor chega com pressa: “preciso de alguém para ontem”.',[['Alinho o perfil e saio buscando candidatos agora.',{rs:2}],['Pergunto que problema do negócio essa vaga resolve.',{bp:2,rs:1}],['Vejo se alguém do time pode crescer para essa vaga.',{td:2}],['Confiro cargo, faixa e benefícios antes de abrir.',{csb:2}]]],
+['O clima do time despencou na pesquisa. Sua primeira ação?',[['Abro uma conversa e comunico com clareza o que vem agora.',{cc:2}],['Cruzo turnover e absenteísmo para achar o padrão.',{bp:2}],['Verifico carga de trabalho, ergonomia e sinais de adoecimento.',{sst:2}],['Monto um treinamento de liderança para quem gerencia o time.',{td:2,cc:1}]]],
+['Você ganha verba para um projeto. Qual escolhe?',[['Um programa de acolhimento para quem acabou de chegar.',{cc:2,rs:1}],['Um painel de indicadores de pessoas para a diretoria.',{bp:2}],['Um plano de carreira claro para cada cargo.',{csb:2,td:1}],['Uma campanha de prevenção de acidentes e bem-estar.',{sst:2}]]],
+['Qual elogio você mais gostaria de ouvir?',[['“Com você, nada fica pendente nem fora do prazo.”',{dp:2}],['“Você sempre acha a pessoa certa para a vaga.”',{rs:2}],['“Depois do seu treinamento, eu cresci muito.”',{td:2}],['“Você enxerga o que os números estão dizendo.”',{bp:2}]]],
+['No fim do dia, o que te dá mais energia?',[['Ver tudo conferido, certinho e dentro da lei.',{dp:2,sst:1}],['Ver alguém que eu indiquei começar numa vaga.',{rs:2}],['Ver o time se sentindo pertencente e valorizado.',{cc:2}],['Ver a regra de carreira e salário ficar justa para todos.',{csb:2}]]],
+['A empresa quer crescer 30% em um ano. Qual é o seu papel?',[['Contratar e integrar gente nova no ritmo certo.',{rs:2}],['Garantir que o time cresça junto, com formação e liderança.',{td:2,cc:1}],['Planejar orçamento de pessoas e faixas de remuneração.',{csb:2,bp:1}],['Garantir que o crescimento não custe a saúde de ninguém.',{sst:2}]]]];
+function ic(k,bg){var S='stroke="#0a0a1f" stroke-width="3.4" stroke-linejoin="round"',g={
+dp:'<rect x="9" y="4" width="30" height="40" fill="#f7f7f3" '+S+'/><path d="M16 15 H32 M16 23 H32 M16 31 H26" stroke="#0a0a1f" stroke-width="3"/><rect x="18" y="1" width="12" height="7" fill="#c6f432" '+S+'/>',
+rs:'<circle cx="20" cy="20" r="12" fill="#f7f7f3" '+S+'/><path d="M29 29 L42 42" stroke="#0a0a1f" stroke-width="8" stroke-linecap="round"/><path d="M29 29 L42 42" stroke="#2340ff" stroke-width="3" stroke-linecap="round"/>',
+csb:'<circle cx="24" cy="24" r="18" fill="#c6f432" '+S+'/><path d="M30 17 C27 13 17 14 18 20 C19 26 30 22 30 29 C30 35 20 36 17 31 M24 10 V38" fill="none" stroke="#0a0a1f" stroke-width="3.4" stroke-linecap="round"/>',
+td:'<path d="M24 8 L45 18 L24 28 L3 18Z" fill="#2340ff" '+S+'/><path d="M13 24 V34 C18 40 30 40 35 34 V24" fill="#f7f7f3" '+S+'/><path d="M43 20 V34" stroke="#0a0a1f" stroke-width="3"/>',
+cc:'<path d="M24 42 L6 24 A10 10 0 0 1 24 12 A10 10 0 0 1 42 24 Z" fill="#ff5cb5" '+S+'/><path d="M16 22 H32" stroke="#0a0a1f" stroke-width="3"/>',
+sst:'<path d="M24 4 L41 10 V24 C41 34 33 41 24 45 C15 41 7 34 7 24 V10Z" fill="#2340ff" '+S+'/><path d="M24 14 V32 M15 23 H33" stroke="#c6f432" stroke-width="5" stroke-linecap="round"/>',
+bp:'<rect x="5" y="26" width="9" height="16" fill="#ff5cb5" '+S+'/><rect x="19" y="14" width="9" height="28" fill="#c6f432" '+S+'/><rect x="33" y="4" width="9" height="38" fill="#2340ff" '+S+'/>'}[k];
+return '<div class="ic" style="background:'+bg+'"><svg viewBox="0 0 48 48">'+g+'</svg></div>'}
+var st=document.getElementById('st'),scr=document.getElementById('scr'),ob=document.getElementById('ob'),pg=document.getElementById('pg');
+var qi=0,sc={},busy=false,res=null;
+function win(t,b){return '<div class="card"><div class="bar"><span>'+t+'</span><i><b></b><b></b><b></b></i></div><div class="in">'+b+'</div></div>'}
+function show(h,l){scr.innerHTML=h;scr.style.animation='none';scr.offsetWidth;scr.style.animation='';pg.textContent=l}
+function intro(){qi=0;sc={};K.forEach(function(k){sc[k]=0});
+ show(win('casting_rh.exe','<span class="chip">QUIZ · TEATRO DO RH</span><p class="h">Que profissional de <mark>RH</mark> você seria?</p><p class="s">Responda 8 cenas do dia a dia e descubra qual papel você ocuparia no elenco coral do RH.</p><button class="btn" id="go" type="button">▶ COMEÇAR</button>'),'abertura');
+ document.getElementById('go').onclick=ask}
+function ask(){var q=Q[qi],o=q[1].map(function(x,i){return i}).sort(function(){return Math.random()-.5}),pr='<div class="pr" aria-hidden="true">';
+ for(var i=0;i<8;i++)pr+='<span class="'+(i<qi?'d':i===qi?'n':'')+'"></span>';pr+='</div>';
+ show(win('cena_'+(qi+1)+'_de_8.exe',pr+'<p class="h" style="font-size:5.6cqw;margin-bottom:2cqw">'+q[0]+'</p>'+o.map(function(i){return '<button class="opt" data-i="'+i+'" type="button">'+q[1][i][0]+'</button>'}).join('')),'cena '+(qi+1)+'/8');
+ [].forEach.call(scr.querySelectorAll('.opt'),function(b){b.onclick=function(){var w=q[1][+b.dataset.i][1];for(var k in w)sc[k]+=w[k];qi++;qi<8?ask():finish()}})}
+function finish(){if(busy)return;busy=true;var m=Math.max.apply(null,K.map(function(k){return sc[k]})),top=K.filter(function(k){return sc[k]===m}),a=top[Math.floor(Math.random()*top.length)];
+ var rest=K.filter(function(k){return k!==a}).sort(function(x,y){return sc[y]-sc[x]});res={a:a,b:rest[0],m:m};
+ st.classList.add('closed');pg.textContent='cortinas';
+ setTimeout(function(){result();setTimeout(function(){st.classList.remove('closed');setTimeout(function(){busy=false},1000)},150)},1100)}
+function result(){var r=R[res.a],o=R[res.b];
+ show(win('seu_papel.exe','<div class="top">'+ic(res.a,r.c)+'<div><small>VOCÊ SERIA · '+r.s+'</small><p class="h" style="font-size:'+(r.n.length>26?5.6:r.n.length>20?6.4:7.4)+'cqw">'+r.n+'</p></div></div><span class="chip">'+r.role+'</span><p class="rw"><b>SUPERPODER</b>'+r.w+'</p><p class="rw"><b class="a">CUIDADO COM</b>'+r.x+'</p><p class="rw"><b class="l">FALA MARCANTE</b>'+r.f+'</p><button class="btn sm" id="mp" type="button">VER MEU MAPA ▶</button><button class="btn sm" id="cp" type="button">COPIAR</button>'),'seu papel');
+ document.getElementById('mp').onclick=map;
+ document.getElementById('cp').onclick=function(){var t=this,m='Fiz o quiz “Que profissional de RH você seria?” e meu papel no elenco é: '+r.n+' ('+r.role.toLowerCase()+'). Descubra o seu: '+location.href.split('#')[0];try{navigator.clipboard.writeText(m).then(function(){t.textContent='COPIADO ✓'},function(){t.textContent='COPIE MANUALMENTE'})}catch(e){t.textContent='COPIE MANUALMENTE'}}}
+function map(){var tot=K.reduce(function(s,k){return s+sc[k]},0)||1,o=K.slice().sort(function(a,b){return sc[b]-sc[a]}),mx=Math.max(sc[o[0]],1);
+ show(win('mapa_do_elenco.exe','<span class="chip">SEU MAPA NO ELENCO</span>'+o.map(function(k,i){var p=Math.round(sc[k]/mx*100);return '<div class="mp"><label>'+R[k].s+' · '+SH[k]+'</label><div class="'+(i===0?'top1':'')+'"><i data-w="'+p+'"></i></div><em>'+Math.round(sc[k]/tot*100)+'%</em></div>'}).join('')+'<p class="s" style="margin:2cqw 0">Seu coadjuvante: <mark>'+R[res.b].n+'</mark>. Todo elenco coral precisa dos dois.</p><button class="btn sm" id="bk" type="button">‹ VOLTAR</button><button class="btn sm" id="ag" type="button">↻ JOGAR DE NOVO</button>'),'mapa');
+ setTimeout(function(){[].forEach.call(scr.querySelectorAll('i[data-w]'),function(i){i.style.width=i.dataset.w+'%'})},60);
+ document.getElementById('bk').onclick=result;document.getElementById('ag').onclick=intro}
+document.getElementById('op').onclick=function(){ob.classList.add('hide');intro();setTimeout(function(){st.classList.remove('closed')},120)};
+</script>
+</body>
+</html>
